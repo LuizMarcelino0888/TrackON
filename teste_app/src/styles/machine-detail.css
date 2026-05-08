@@ -1,0 +1,84 @@
+.machine-header {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 22px;
+  margin-bottom: 20px;
+}
+
+.machine-summary {
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.16);
+}
+
+.machine-summary-title h2 {
+  margin: 0 0 6px;
+}
+
+.machine-summary p {
+  margin-bottom: 0;
+  max-width: 95%;
+}
+
+.next-maintenance {
+  align-self: start;
+}
+
+.next-maintenance > p {
+  margin: 2px 0 14px;
+}
+
+.next-maintenance-card {
+  background: #6e56aa;
+  color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.next-maintenance-card span,
+.next-maintenance-card strong,
+.next-maintenance-card small {
+  display: block;
+  padding: 0 16px;
+}
+
+.next-maintenance-card span {
+  padding-top: 10px;
+  opacity: 0.86;
+}
+
+.next-maintenance-card strong {
+  font-size: 30px;
+  line-height: 1.2;
+  padding-bottom: 10px;
+}
+
+.next-maintenance-card small {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.machine-detail .table-panel {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.machine-detail thead tr {
+  background: #d7d7d8;
+}
+
+.machine-detail tbody td {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.machine-detail .status-done {
+  width: 96px;
+}
+.title-edit {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

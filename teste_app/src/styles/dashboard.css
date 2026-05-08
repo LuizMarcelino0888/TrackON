@@ -1,0 +1,140 @@
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--gray-bg);
+}
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 220px;
+  background: var(--purple);
+  color: #fff;
+  padding: 20px 14px;
+}
+
+.brand-with-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.brand-with-logo:hover {
+  opacity: 0.8;
+}
+
+.sidebar-logo {
+  width: 100px;
+  object-fit: contain;
+}
+
+.sidebar-nav {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-link {
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.sidebar-link-icon {
+  width: 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.sidebar-link.active,
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.sidebar-submenu {
+  display: grid;
+  margin: 4px 0 6px 12px;
+  gap: 4px;
+}
+
+.sidebar-sublink {
+  padding: 7px 12px;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 600;
+}
+
+.sidebar-sublink.active,
+.sidebar-sublink:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.dashboard-content {
+  margin-left: 220px;
+  flex: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.topbar-logo {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.dashboard-topbar h1 {
+  margin: 0;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topbar-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #dddde5;
+  background: #fff;
+  color: #454550;
+  cursor: pointer;
+}
+
+.dashboard-main {
+  flex: 1;
+}

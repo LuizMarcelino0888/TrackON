@@ -1,0 +1,54 @@
+@media (max-width: 1024px) {
+  .card-grid,
+  .footer,
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+  }
+
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .dashboard-content {
+    margin-left: 0;
+  }
+
+  .maintenance-controls,
+  .title-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .overview-highlight-row,
+  .overview-bottom-grid,
+  .machine-header,
+  .maintenance-detail-grid,
+  .create-maintenance-grid,
+  .create-maintenance-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .maintenance-title-row h2 {
+    font-size: 34px;
+  }
+
+  .create-maintenance-modal h3,
+  .create-maintenance-col h4,
+  .create-maintenance-col label span,
+  .create-maintenance-col input,
+  .create-maintenance-col select,
+  .create-maintenance-col textarea,
+  .create-maintenance-inline-btn,
+  .create-maintenance-added strong,
+  .create-maintenance-added p,
+  .create-maintenance-added ul,
+  .create-maintenance-items,
+  .create-maintenance-empty {
+    font-size: 18px;
+  }
+}

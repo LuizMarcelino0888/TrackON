@@ -1,0 +1,90 @@
+.notifications-intro {
+  margin: 0 0 18px;
+  color: #5a5a62;
+  font-size: 15px;
+  max-width: 640px;
+  line-height: 1.5;
+}
+
+.notifications-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notification-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px 20px;
+  align-items: center;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+@media (max-width: 640px) {
+  .notification-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+.notification-card-main strong {
+  display: block;
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.notification-card-main span {
+  display: block;
+  font-size: 14px;
+  color: #6a6a73;
+}
+
+.notification-card-main .status-progress,
+.notification-card-main .status-scheduled {
+  margin-top: 10px;
+  display: inline-flex;
+  width: auto;
+  min-width: auto;
+  max-width: 150px;
+  padding: 4px 10px;
+  font-size: 12px;
+  white-space: nowrap;
+  color: #fff;
+}
+
+.notification-card-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .notification-card-meta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+
+.notification-card-date {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--purple-dark);
+}
+
+.notifications-empty {
+  padding: 24px;
+  text-align: center;
+  color: #6a6a73;
+  background: #fff;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+}

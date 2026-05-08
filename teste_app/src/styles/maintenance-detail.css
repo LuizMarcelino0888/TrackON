@@ -1,0 +1,98 @@
+.maintenance-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.maintenance-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.maintenance-title-row h2 {
+  margin: 0;
+  font-size: 44px;
+}
+
+.maintenance-detail-header p {
+  margin: 4px 0;
+}
+
+.maintenance-detail-page .panel {
+  border-radius: 14px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
+}
+
+.detail-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.maintenance-cost-row {
+  margin-bottom: 22px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.maintenance-cost-row .estimated-cost {
+  width: fit-content;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.maintenance-cost-row .estimated-cost strong {
+  font-size: 1.15em;
+}
+
+.maintenance-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.detail-left-column {
+  display: grid;
+  gap: 14px;
+}
+
+.maintenance-desc p {
+  margin-bottom: 0;
+}
+
+.maintenance-assignees .people-list div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.maintenance-checklist {
+  display: flex;
+  flex-direction: column;
+}
+
+.maintenance-assets {
+  align-self: start;
+}
+
+.material-list li strong {
+  font-weight: 500;
+}
+
+.checklist-nav {
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+.checklist-nav.table-pagination button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

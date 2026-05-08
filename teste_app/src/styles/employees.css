@@ -1,0 +1,47 @@
+.table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.employee-modal {
+  width: min(520px, 100%);
+}
+
+.employee-modal .create-maintenance-col label span {
+  font-size: 16px;
+}
+
+.employee-modal .create-maintenance-col input,
+.employee-modal .create-maintenance-col select {
+  font-size: 16px;
+}
+
+.employee-modal h3 {
+  font-size: 24px;
+}
+
+.employee-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-secondary-solid {
+  border: 1px solid #c8bbeb;
+  background: #fff;
+  color: var(--purple-dark);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-secondary-solid:hover {
+  background: #f7f4fc;
+}
